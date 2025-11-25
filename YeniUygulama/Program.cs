@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System;
 
 namespace YeniUygulama
 {
@@ -10,14 +6,28 @@ namespace YeniUygulama
     {
         static void Main(string[] args)
         {
-            // bir değişiklik yapacam--
+            PrintProjectSteps();
+        }
 
-            for (int a = 0; a<10;a++)
+        private static void PrintProjectSteps()
+        {
+            string[] steps =
             {
-                Console.WriteLine("djksjkdjf");
-                Console.WriteLine("dadım");
-                Console.WriteLine("mehmet");
+                "1) Flutter mobil istemci: Kullanıcı etkileşimi ve formlar",
+                "2) ASP.NET Core Web API: İstekleri karşılama ve iş kuralları",
+                "3) EF Core + SQL veritabanı: Verileri kalıcı saklama",
+                "4) Kural tabanlı öneri algoritması: Kullanıcı verisine göre puanlama",
+                "5) Admin paneli: İşletmeleri yönetme ve onaylama"
+            };
+
+            Console.WriteLine("Proje Yol Haritası (Özet):\n");
+
+            for (int index = 0; index < steps.Length; index++)
+            {
+                Console.WriteLine($"Adım {index + 1}: {steps[index]}");
             }
+
+            Console.WriteLine("\nBu adımları ilerledikçe detaylandıracağız.");
         }
     }
 }
